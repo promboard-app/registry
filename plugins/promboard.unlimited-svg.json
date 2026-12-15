@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "promboard.unlimited-svg",
+  "name": "Unlimited-SVG — 이미지를 SVG(벡터)로 다시 그리기",
+  "description": "바이두의 Unlimited-SVG(2026-12, MIT)로 이미지 한 장을 고칠 수 있는 SVG(경로 · 그라데이션 · 묶음)로 다시 그린다. 로고 · 아이콘 · 도표는 원본에 가깝게, 그림 · 사진은 구도와 사물을 살려 벡터로 옮긴다. 가중치 6.7GB 를 받는다. NVIDIA 그래픽카드(VRAM 12GB 이상)에서만 돈다(공식 코드가 CUDA 전용) — 맥 · CPU 는 안 된다. 결과 SVG 는 앱이 저장 전에 스크립트 · 외부 참조를 지운다.",
+  "author": "PromBoard",
+  "license": "MIT",
+  "repository": "https://github.com/promboard-app/unlimited-svg",
+  "contents": [
+    "nodes"
+  ],
+  "nodes": [
+    "vectorize"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "app": ">=1.0.19",
+      "url": "https://github.com/promboard-app/unlimited-svg/releases/download/v1.0.0/promboard.unlimited-svg-1.0.0.zip",
+      "bytes": 416350,
+      "sha256": "4d6f810aad1a73817864f506238ea13963ed62b4d11288772924b21ac2cbc956",
+      "permissions": {},
+      "categories": [
+        "vectorize"
+      ],
+      "gpu": {
+        "vramMinMb": 12288,
+        "cpuAllowed": false
+      },
+      "platforms": [
+        "win",
+        "linux"
+      ]
+    }
+  ]
+}
