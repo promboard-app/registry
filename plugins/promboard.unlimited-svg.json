@@ -31,6 +31,25 @@
         "win",
         "linux"
       ]
+    },
+    {
+      "version": "1.1.0",
+      "app": ">=1.0.19",
+      "url": "https://github.com/promboard-app/unlimited-svg/releases/download/v1.1.0/promboard.unlimited-svg-1.1.0.zip",
+      "bytes": 426895,
+      "sha256": "ced16a48fde9f6b05b31a995ef4bd13111161b0057b8ee9c26f6d1018cce3bbe",
+      "permissions": {},
+      "categories": [
+        "vectorize"
+      ],
+      "gpu": {
+        "vramMinMb": 12288,
+        "cpuAllowed": false
+      },
+      "platforms": [
+        "win",
+        "linux"
+      ]
     }
   ]
 }
